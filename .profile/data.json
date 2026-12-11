@@ -1,5 +1,5 @@
 {
- "key": "fec19030",
+ "key": "7c4e0ecf",
  "stars": 0,
  "contributions": 152,
  "repos": 53,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
